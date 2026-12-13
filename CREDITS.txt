@@ -1,0 +1,180 @@
+MERIDIAN  /  ORBITAL SHIPYARD
+
+Planetary imagery
+
+Jupiter Global Map (2019), Hubble Space Telescope.
+NASA, ESA, A. Simon (Goddard Space Flight Center) and M. H. Wong
+(University of California, Berkeley). The simulator uses a reduced
+latitude map with missing polar data excluded and relights it.
+https://science.nasa.gov/asset/hubble/jupiter-global-map-2019/
+
+A Full Sweep of Saturn's Rings, Cassini PIA11142.
+NASA/JPL/Space Science Institute. A one-dimensional radial scan of
+the mosaic is the basis for the fictional rings' optical parameters.
+https://science.nasa.gov/resource/a-full-sweep-of-saturns-rings-unlabeled/
+
+Additional source retained in the project directory
+
+Jupiter's Swirling Cloud Formations, PIA21978.
+Enhanced image by Kevin M. Gill (CC BY) based on images provided courtesy
+of NASA/JPL-Caltech/SwRI/MSSS.
+https://science.nasa.gov/photojournal/jupiters-swirling-cloud-formations/
+https://creativecommons.org/licenses/by/4.0/
+
+CGI Moon Kit (2019), NASA's Scientific Visualization Studio, Ernie Wright.
+Lunar Reconnaissance Orbiter WAC color mosaic and Lunar Orbiter Laser
+Altimeter elevation data, rendered as the surface of a fictional satellite.
+https://svs.gsfc.nasa.gov/4720/
+
+Local copies and derivatives are bundled with the simulator. The real-time shader remaps, combines,
+and relights them to form the fictional worlds. No endorsement is implied.
+
+Cinematography reference
+
+Real and raw, the miniature fx behind Interstellar, fxguide.
+https://www.fxguide.com/fxfeatured/real-and-raw-the-miniature-fx-behind-interstellar/
+The film informed lighting choices only. No film footage or models are included.
+
+Photographic references studied for the cockpit and shipyard
+
+NASA Dryden Flight Research Center, EC95-43155-7, F-18 Instrument Panel, 1995.
+https://www.nasa.gov/image-article/f-18-chase-aircraft-9/
+https://www.nasa.gov/wp-content/uploads/2023/04/sp-4309.pdf#page=101
+
+NASA Armstrong Flight Research Center, AFRC2023-0064-02.
+https://images-assets.nasa.gov/image/AFRC2023-0064-02/AFRC2023-0064-02~medium.jpg
+
+Additional cockpit and canopy studies
+https://commons.wikimedia.org/wiki/File:T-38C_cockpit.jpg
+https://commons.wikimedia.org/wiki/File:309510main_E95-43155-7_full.jpg
+https://commons.wikimedia.org/wiki/File:284326main_ED08-0252-06_full_full.jpg
+
+NASA, Dragon’s-Eye View, and the International Space Station seen from Crew Dragon.
+https://www.nasa.gov/image-article/dragons-eye-view/
+https://www.nasa.gov/image-article/station-pictured-from-spacex-crew-dragon-13/
+
+The cockpit and station are original meshes. These photographs are outside the simulation.
+
+Terrain
+
+produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus
+Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European
+Union and ESA; all rights reserved.
+https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+https://copernicus-dem-30m.s3.amazonaws.com/readme.html
+The Fiordland relief has been cropped, quantized and resampled. The planet
+uses displaced and remapped terrain with modified coastlines and sea level.
+
+Cloud cover from the NASA Earth Observatory Blue Marble composite.
+NASA Goddard Space Flight Center, Reto Stöckli and Robert Simmon.
+https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/
+
+Surface textures, Poly Haven, CC0.
+https://polyhaven.com/a/rock_06
+https://polyhaven.com/a/mossy_rock
+https://polyhaven.com/a/river_small_rocks
+
+Satellite land cover
+
+New Zealand Imagery was accessed on 13 December 2026 from
+https://registry.opendata.aws/nz-imagery/. Licensed by Planet for re-use
+under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+The 2023–24 10 m Sentinel-2 composite was produced by the European Space
+Agency and processed and hosted by Toitū Te Whenua Land Information
+New Zealand. Reprojected, cropped, downsampled and relit for this scene.
+https://data.linz.govt.nz/layer/120423-new-zealand-10m-satellite-imagery-2023-2024/
+https://nz-imagery.s3.ap-southeast-2.amazonaws.com/new-zealand/new-zealand_2023-2024_10m/rgb/2193/collection.json
+
+Normal and roughness maps for the painted metal, Poly Haven, CC0.
+https://polyhaven.com/a/metal_plate_02
+
+Tree Bark 03 diffuse and OpenGL normal maps, Poly Haven, CC0.
+https://polyhaven.com/a/tree_bark_03
+The tree forms, twig masks and leaf textures were generated for Meridian.
+
+High-resolution terrain and vegetation
+
+New Zealand Contour-Interpolated 8 m DEM, produced by Geographx,
+licensed for reuse under CC BY 4.0 by Toitū Te Whenua Land Information
+New Zealand. Accessed 13 December 2026 from https://registry.opendata.aws/nz-elevation/
+https://nz-elevation.s3.ap-southeast-2.amazonaws.com/new-zealand/new-zealand-contour/dem_8m/2193/collection.json
+Cropped, sampled on local 9 m and 10 m grids, rounded and blended with
+Copernicus elevation data. For visualization only. Includes BX15 and
+BX16 around Aoraki, also registered to the 2023–24 Sentinel-2 summer
+composite credited above to estimate glacier and vegetation coverage.
+
+Southland 0.75 m Rural Aerial Photos (2005–2011), licensed for reuse
+under CC BY 4.0 by The Southland Consortium. Hosted and processed by
+Toitū Te Whenua Land Information New Zealand. Accessed 13 December 2026
+from https://registry.opendata.aws/nz-imagery/
+https://nz-imagery.s3.ap-southeast-2.amazonaws.com/southland/southland_2005-2011_0.75m/rgb/2193/collection.json
+Cropped and reprojected from 3 m overviews. Vegetation and high-frequency
+detail used for surface shading.
+https://creativecommons.org/licenses/by/4.0/
+
+Additional lighting and form references, outside the simulator
+
+U.S. Air Force photograph by Staff Sgt. Christopher Boitz.
+https://commons.wikimedia.org/wiki/File:F-16_Fighter_Pilot.jpg
+NASA Expeditions 57 and 64, ISS057-E-102393 and ISS064-E-004108,
+cargo freighter in approach and at the orbital complex.
+https://www.nasa.gov/image-article/northrop-grummans-cygnus-space-freighter-approaches-international-space-station/
+https://www.nasa.gov/image-article/cygnus-cargo-craft-soyuz-crew-ship/
+
+NASA Expedition 61, ISS061-E-70168, through the Cupola.
+https://www.nasa.gov/image-article/spacex-dragon-approaches-station-over-mediterranean-sea/
+
+https://commons.wikimedia.org/wiki/File:F-15_Eagle_Cockpit.jpg
+https://commons.wikimedia.org/wiki/File:Fighter_cockpit.jpg
+https://science.nasa.gov/earth/earth-observatory/airglow-over-the-indian-ocean-147367/
+https://www.nasa.gov/image-article/earths-atmospheric-glow/
+
+
+three
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+three-mesh-bvh
+
+MIT License
+
+Copyright (c) 2018 Garrett Johnson
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
