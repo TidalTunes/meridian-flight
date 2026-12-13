@@ -4,15 +4,16 @@
 
 A real-time Three.js flight demo. Use a hardware-accelerated WebGL 2 browser. The first flight downloads about 40 MB of geometry, lighting and surface maps.
 
-You launch 58 km above the planet with a squadron in pursuit of two retreating formations. You control the flight path. Follow the blue chevrons, pull up over the water and bank left into the canyon. Aim for the orange diamond and hold left click to fire.
+You launch 65 km above the planet with a squadron in pursuit of two retreating formations. You control the flight path. Follow the blue chevrons, pull up over the water and bank left into the canyon. Move the reticle over a fighter. An orange diamond marks the selected target. Hold left click to fire.
 
-At full throttle on the initial heading, you have about 43 seconds in space before the controls switch to jet flight. Watch the SPACE / JET indicator next to the throttle. The squadron flies independently. Press F to rejoin if you fall behind.
+At full throttle on the initial heading, you have about 34 seconds in space before the controls switch to jet flight. Watch the SPACE / JET indicator next to the throttle. The formations fly independently at 93% of your boosted speed. Full throttle matches their pace. Hold Space to close the gap. Center the mouse to hold your heading. Press F to rejoin if you fall behind.
 
 | Key | In flight |
 | --- | --- |
 | W / S | Increase or decrease throttle |
 | A / D | Roll left or right |
-| Mouse | Pitch and yaw in space, pitch and bank in the air |
+| Mouse | Steer and aim in both camera views |
+| Left click | Hold to fire |
 | Q / E | Strafe in space or use the rudder in the air |
 | Space | Boost or afterburner |
 | Shift | Drift in space, airbrake in atmosphere |
