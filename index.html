@@ -26,12 +26,12 @@
 <link data-planet rel="preload" href="./textures/southland.jpg" as="image" crossorigin>
 <link data-planet rel="preload" href="./textures/crowns.jpg" as="image" crossorigin>
 <link data-planet rel="preload" href="./textures/swell.png" as="image" crossorigin>
-  <script type="module" crossorigin src="./assets/index-CG9lGSiu.js"></script>
+  <script type="module" crossorigin src="./assets/index-CSb4jFe0.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-core-CmoJGPX_.js">
   <link rel="modulepreload" crossorigin href="./assets/three-renderer-CRuQcCaw.js">
   <link rel="modulepreload" crossorigin href="./assets/spatial-index-ChgIIGW7.js">
-  <link rel="modulepreload" crossorigin href="./assets/formation-h5AkdrYV.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-Ci8G1qgx.css">
+  <link rel="modulepreload" crossorigin href="./assets/formation-CHw0GISy.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-Da-iYLrH.css">
 </head>
 <body data-demo="chase" data-start="battle">
 <canvas id="space" aria-label="Chase the retreating fleet from space to the canyon. Open controls with Tab."></canvas>
@@ -57,7 +57,7 @@
   <div class="telemetry">
     <div class="height" id="height" hidden></div>
     <div class="speed"><output id="speed">000</output><span>M/S</span><span id="boost">BOOST</span></div>
-    <div class="ruler"><i></i></div><span id="lever"></span>
+    <div class="ruler"><i></i></div><span id="lever"></span><span id="mode"></span>
     
   </div>
   <div class="hints">
@@ -69,6 +69,7 @@
     <button data-do="camera" title="Switch cockpit and chase views"><kbd>C</kbd>Camera</button>
     <button data-do="help"><kbd>Tab</kbd>Controls</button>
   </div>
+  <button data-do="regroup" id="regroup" hidden><kbd>F</kbd> Rejoin squadron</button>
   <div id="touch">
     <div id="pad"><i></i></div>
     <div id="side"><button class="in-flight" data-hold="Primary">Fire</button><button data-hold="Space">Boost</button><button data-hold="ShiftLeft">Drift</button><button data-hold="KeyX">Brake</button></div>
@@ -87,19 +88,21 @@
         <div>Fire<span><kbd>Left click</kbd></span></div>
         <div>Throttle + / −<span><kbd>W</kbd><kbd>S</kbd></span></div>
         <div>Roll<span><kbd>A</kbd><kbd>D</kbd></span></div>
-        <div>Boost<span><kbd>Space</kbd></span></div>
-        <div>Drift<span><kbd>Shift</kbd></span></div>
+        <div>Strafe / rudder<span><kbd>Q</kbd><kbd>E</kbd></span></div>
+        <div>Boost / afterburner<span><kbd>Space</kbd></span></div>
+        <div>Drift / airbrake<span><kbd>Shift</kbd></span></div>
       </div>
       <div><h2>View</h2>
         <div>Cockpit / chase<span><kbd>C</kbd></span></div>
         <div>Look around<span><kbd>Right drag</kbd></span></div>
         <div>Zoom<span><kbd>Scroll</kbd></span></div>
         <div>Hide overlay<span><kbd>H</kbd></span></div>
+        <div>Rejoin squadron<span><kbd>F</kbd></span></div>
         <div>Restart<span><kbd>R</kbd></span></div>
         <div>Pause<span><kbd>P</kbd></span></div>
       </div>
     </div>
-    <p class="desk-note">Center the mouse to follow the squadron. Aim for the orange diamond and hold left click to fire. Hold Shift to coast while you turn.</p>
+    <p class="desk-note">Follow the blue chevrons. Pull up over the water and bank into the canyon. Hold left click to fire at the orange diamond. Shift drifts in space and brakes in air.</p>
     <p class="touch-note">Move the left stick up and down for throttle or sideways to roll. Drag the view to steer. Hold Fire to shoot.</p>
     </div>
     <div class="pause-actions"><button data-do="reset">Restart chase <kbd>R</kbd></button>
