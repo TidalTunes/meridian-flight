@@ -10,7 +10,9 @@ Move the mouse to set a heading under the blue center ring. Stop moving and the 
 
 Left click fires and captures the mouse for unlimited travel where supported. Press Esc to release the mouse. Right drag to look around without steering.
 
-You can make tighter turns at lower speeds. Try 65–70% throttle behind the first retreating flights. The target readout shows range and how quickly the gap is closing or opening.
+You can make tighter turns at lower speeds. Try 80–85% throttle behind the first retreating flights. The target readout shows range and how quickly the gap is closing or opening.
+
+Use A and D to roll. Release the key in space and the fighter holds that roll. In the atmosphere, automatic leveling eases back in. Watch for enemy flights turning together as they line up a brief attack and break away.
 
 Hold S to slow to a stop in orbit or to flying speed in air. Press X to cut the throttle and brake harder. Hold Shift in orbit to turn while carrying your momentum.
 
