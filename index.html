@@ -26,12 +26,12 @@
 <link data-planet rel="preload" href="./textures/southland.jpg" as="image" crossorigin>
 <link data-planet rel="preload" href="./textures/crowns.jpg" as="image" crossorigin>
 <link data-planet rel="preload" href="./textures/swell.png" as="image" crossorigin>
-  <script type="module" crossorigin src="./assets/index-DgQ54FcI.js"></script>
+  <script type="module" crossorigin src="./assets/index-_0OjoGgJ.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-core-BIjbzjfI.js">
   <link rel="modulepreload" crossorigin href="./assets/three-renderer-Bm35c4Sw.js">
   <link rel="modulepreload" crossorigin href="./assets/spatial-index-DHWp5iJc.js">
-  <link rel="modulepreload" crossorigin href="./assets/formation-CEgQwqmY.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-r8yfvEY6.css">
+  <link rel="modulepreload" crossorigin href="./assets/formation-bbkbFO5e.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-cK1Xye24.css">
 </head>
 <body data-demo="defense" data-start="battle">
 <canvas id="space" aria-label="Launch from a carrier, break through the orbital fleet and disable the coastal relays. Open controls with Tab."></canvas>
@@ -63,7 +63,7 @@
   <div class="hints">
     
     
-    <span class="in-flight firing">Hold click to fire</span>
+    <span class="in-flight firing"><span class="fire-tip">Hold click to fire</span><span class="release-tip">Esc releases mouse</span></span>
     
     <button data-do="reset" class="back" title="Reset flight"><kbd>R</kbd>Reset</button>
     <button data-do="camera" title="Switch cockpit and chase views"><kbd>C</kbd>Camera</button>
@@ -84,7 +84,7 @@
       
     <div class="bindings">
       <div><h2>Flight</h2>
-        <div>Steer<span><kbd>Mouse</kbd></span></div>
+        <div>Set heading<span><kbd>Mouse</kbd></span></div>
         <div>Fire<span><kbd>Left click</kbd></span></div>
         <div>Throttle + / −<span><kbd>W</kbd><kbd>S</kbd></span></div>
         <div>Roll<span><kbd>A</kbd><kbd>D</kbd></span></div>
@@ -100,10 +100,11 @@
         <div>Hide overlay<span><kbd>H</kbd></span></div>
         <div>Turn to bearing<span><kbd>F</kbd></span></div>
         <div>Restart<span><kbd>R</kbd></span></div>
+        <div>Release mouse<span><kbd>Esc</kbd></span></div>
         <div>Pause<span><kbd>P</kbd></span></div>
       </div>
     </div>
-    <p class="desk-note">Ease back to about 70% throttle to stay behind the first flights. Hold S to stop in space. Use Shift to drift. Steer the white sight onto the amber circle and fire straight ahead within 2.8 km. Follow the blue chevrons to clear the guards and expose each Lantern. F turns toward the marker. Steer to cancel.</p>
+    <p class="desk-note">Move the mouse to set a heading. Stop moving and the white nose sight settles on the blue center ring. Hold an arrow key for a continuous turn. Try 70% throttle behind the first flights. Hold S to stop in space. Fire when the white sight meets the amber circle within 2.8 km. F turns toward the next objective. Steer to cancel.</p>
     <p class="touch-note">Move the left stick up and down for throttle or sideways to roll. Drag to put the white sight on the amber circle, then hold Fire. Clear the guards, chase the transports and disable the coastal relays.</p>
     </div>
     <div class="pause-actions"><button data-do="reset">Restart battle <kbd>R</kbd></button>
