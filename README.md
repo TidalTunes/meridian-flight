@@ -6,7 +6,11 @@ A real-time Three.js flight demo. Use a hardware-accelerated WebGL 2 browser. Th
 
 Launch from Resolute with the U.S. fleet above a fictional mountain coast. The defending fleet has two Lanterns. Each is shielded by a flight of three guards. Follow the blue chevrons to find them.
 
-Move the mouse to steer. Center it to steady the ship. Both guns point forward. Put the white sight over the amber lead circle and hold left click within 2.8 km. The circle turns green when the sights line up.
+Move the mouse to steer. Center it to steady the ship. You can make tighter turns at lower speeds. Try 65–70% throttle behind the first retreating flights. The target readout shows range and how quickly the gap is closing or opening.
+
+Hold S to slow to a stop in orbit or to flying speed in air. Press X to cut the throttle and brake harder. Hold Shift in orbit to turn while carrying your momentum.
+
+Both guns point forward. Put the white sight over the amber lead circle and hold left click within 2.8 km. The circle turns green when the sights line up.
 
 Chase three retreating transports through atmospheric entry. Every transport that gets through sends six extra jets to the runway. There is no automatic speed change. Use boost to catch them, then slow down for the turn over the harbor. In thick air, steer with bank and pitch and use the rudder for small corrections.
 
@@ -15,6 +19,7 @@ Over the harbor, clear each rooftop sentry to expose its linked relay. Finishing
 | Key | In flight |
 | --- | --- |
 | W / S | Increase or decrease throttle |
+| X | Cut throttle and brake hard |
 | A / D | Roll left or right |
 | Mouse | Steer the aircraft |
 | Left click | Hold to fire |
